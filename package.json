@@ -1,0 +1,37 @@
+{
+  "name": "nx-mock-data-generator",
+  "version": "1.0.0",
+  "description": "TypeScript library and CLI for generating mock data with valid foreign key relationships",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "nx-mock-gen": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node dist/test/example.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mock",
+    "data",
+    "generator",
+    "typescript",
+    "foreign-key",
+    "relationships"
+  ],
+  "author": "nx-intelligence",
+  "license": "MIT",
+  "files": [
+    "dist/**/*",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.9.0",
+    "@types/node": "^16.0.0"
+  }
+}

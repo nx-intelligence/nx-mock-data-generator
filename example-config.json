@@ -1,0 +1,49 @@
+{
+  "collections": [
+    {
+      "name": "users",
+      "count": 5,
+      "fields": [
+        { "name": "_id", "type": "uuid" },
+        { "name": "username", "type": "entityName", "options": { "entityType": "User" } },
+        { "name": "email", "type": "string", "options": { "length": 15 } },
+        { "name": "isActive", "type": "boolean" },
+        { "name": "createdAt", "type": "date", "options": { "startDate": "2020-01-01", "endDate": "2024-01-01" } }
+      ]
+    },
+    {
+      "name": "products",
+      "count": 10,
+      "fields": [
+        { "name": "_id", "type": "uuid" },
+        { "name": "name", "type": "entityName", "options": { "entityType": "Product" } },
+        { "name": "price", "type": "number", "options": { "min": 10, "max": 1000, "decimal": true } },
+        { "name": "category", "type": "string", "options": { "length": 8 } },
+        { "name": "inStock", "type": "boolean" }
+      ]
+    },
+    {
+      "name": "orders",
+      "count": 20,
+      "fields": [
+        { "name": "_id", "type": "uuid" },
+        { "name": "orderNumber", "type": "entityName", "options": { "entityType": "Order" } },
+        { "name": "userId", "type": "foreignKey", "options": { "references": "users" } },
+        { "name": "total", "type": "number", "options": { "min": 50, "max": 2000, "decimal": true } },
+        { "name": "status", "type": "string", "options": { "length": 10 } },
+        { "name": "orderDate", "type": "date", "options": { "startDate": "2023-01-01", "endDate": "2024-01-01" } }
+      ]
+    },
+    {
+      "name": "orderItems",
+      "count": 50,
+      "fields": [
+        { "name": "_id", "type": "uuid" },
+        { "name": "orderId", "type": "foreignKey", "options": { "references": "orders" } },
+        { "name": "productId", "type": "foreignKey", "options": { "references": "products" } },
+        { "name": "quantity", "type": "number", "options": { "min": 1, "max": 10 } },
+        { "name": "unitPrice", "type": "number", "options": { "min": 5, "max": 500, "decimal": true } }
+      ]
+    }
+  ]
+}

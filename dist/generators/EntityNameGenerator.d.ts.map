@@ -1,0 +1,1 @@
+{"version":3,"file":"EntityNameGenerator.d.ts","sourceRoot":"","sources":["../../src/generators/EntityNameGenerator.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,iBAAiB,EAAE,MAAM,UAAU,CAAC;AAG7C,qBAAa,mBAAmB;IAC9B;;OAEG;IACH,kBAAkB,CAAC,OAAO,EAAE,iBAAiB,EAAE,KAAK,CAAC,EAAE,MAAM,GAAG,MAAM;CAyBvE"}
