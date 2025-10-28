@@ -1,0 +1,182 @@
+[
+  {
+    "_id": "8ac27127-dbed-40f2-9246-1e7a2ecd5efb",
+    "name": "Company 1",
+    "industry": "gbDRcdUtVZos",
+    "foundedYear": 2000,
+    "isPublic": true,
+    "revenue": 255483020.41427281,
+    "createdAt": "2023-01-22T08:05:58.782Z"
+  },
+  {
+    "_id": "8d4613b6-0fac-4422-b841-48bbfdb7c774",
+    "name": "Company 2",
+    "industry": "N3bCSgmlxgGB",
+    "foundedYear": 2002,
+    "isPublic": false,
+    "revenue": 365977491.46347934,
+    "createdAt": "2021-02-20T13:44:56.347Z"
+  },
+  {
+    "_id": "8a755951-a6bd-4fd5-8492-5e0ae23402e1",
+    "name": "Company 3",
+    "industry": "Uqt0IRlDmCqC",
+    "foundedYear": 2020,
+    "isPublic": true,
+    "revenue": 902444999.9957838,
+    "createdAt": "2022-10-18T02:23:07.249Z"
+  },
+  {
+    "_id": "65b9caf8-8e51-4a49-8411-5f30aeae02bf",
+    "name": "Company 4",
+    "industry": "9ZeMWzIo1Pm0",
+    "foundedYear": 1996,
+    "isPublic": false,
+    "revenue": 165071059.0633575,
+    "createdAt": "2020-08-11T16:49:10.817Z"
+  },
+  {
+    "_id": "e509a0fc-48b6-454b-9f8b-5091bd431de3",
+    "name": "Company 5",
+    "industry": "w5qd5knFvAQR",
+    "foundedYear": 1995,
+    "isPublic": true,
+    "revenue": 421967764.98043144,
+    "createdAt": "2023-12-05T22:44:55.511Z"
+  },
+  {
+    "_id": "f5c69a67-a0e3-40ce-872d-f6b8350775c0",
+    "name": "Company 6",
+    "industry": "G98Jczbo3tLa",
+    "foundedYear": 2003,
+    "isPublic": true,
+    "revenue": 610467386.4771358,
+    "createdAt": "2021-04-05T16:25:45.286Z"
+  },
+  {
+    "_id": "dce6a99d-ea7b-49a7-ac77-3084e0896a9b",
+    "name": "Company 7",
+    "industry": "wEFZQuztrEJk",
+    "foundedYear": 1992,
+    "isPublic": true,
+    "revenue": 616725457.2424805,
+    "createdAt": "2020-11-06T15:03:36.371Z"
+  },
+  {
+    "_id": "9b149395-5c18-4a3f-afe4-3749d4e000f4",
+    "name": "Company 8",
+    "industry": "VIKlryVymUpc",
+    "foundedYear": 2018,
+    "isPublic": false,
+    "revenue": 634505713.5220554,
+    "createdAt": "2021-01-30T08:38:50.558Z"
+  },
+  {
+    "_id": "deae9245-61da-4922-8e8e-9add587735eb",
+    "name": "Company 9",
+    "industry": "ffBDieTUK1dk",
+    "foundedYear": 1996,
+    "isPublic": true,
+    "revenue": 514820313.8080678,
+    "createdAt": "2022-01-07T13:20:33.931Z"
+  },
+  {
+    "_id": "36be4255-e306-426b-a923-a3aca71c696f",
+    "name": "Company 10",
+    "industry": "SQBkzwUWtLUM",
+    "foundedYear": 2012,
+    "isPublic": false,
+    "revenue": 164520334.05922386,
+    "createdAt": "2020-03-28T21:05:56.822Z"
+  },
+  {
+    "_id": "70d58c81-c374-40e7-8e4f-16d4a400bf60",
+    "name": "Company 11",
+    "industry": "GqhXa7xs08Sy",
+    "foundedYear": 2003,
+    "isPublic": true,
+    "revenue": 345345166.4254143,
+    "createdAt": "2020-03-23T16:10:33.617Z"
+  },
+  {
+    "_id": "a5d65323-368d-4d2f-a6b5-60fe37171b87",
+    "name": "Company 12",
+    "industry": "U9JG1zaNE4kw",
+    "foundedYear": 2009,
+    "isPublic": true,
+    "revenue": 410451432.51394284,
+    "createdAt": "2022-03-14T09:19:33.418Z"
+  },
+  {
+    "_id": "b0bfc1ec-345a-4368-aaae-0a062abf60ba",
+    "name": "Company 13",
+    "industry": "nR748ydkLVjX",
+    "foundedYear": 2017,
+    "isPublic": true,
+    "revenue": 156656909.26068082,
+    "createdAt": "2021-03-05T17:08:12.387Z"
+  },
+  {
+    "_id": "fea3b20f-30ca-4746-8384-46f73e6de2dc",
+    "name": "Company 14",
+    "industry": "80ViQV6v8HZa",
+    "foundedYear": 2001,
+    "isPublic": false,
+    "revenue": 710108247.090691,
+    "createdAt": "2023-08-01T20:45:49.171Z"
+  },
+  {
+    "_id": "7557053f-f017-4410-85ce-31a5dcc1de64",
+    "name": "Company 15",
+    "industry": "oz8L7kpJNE9n",
+    "foundedYear": 1998,
+    "isPublic": false,
+    "revenue": 895877999.4165777,
+    "createdAt": "2023-07-04T07:51:59.022Z"
+  },
+  {
+    "_id": "3dd9d154-2de5-4196-a91b-0f3fed9dacec",
+    "name": "Company 16",
+    "industry": "tAfiKeJO7UVf",
+    "foundedYear": 1999,
+    "isPublic": false,
+    "revenue": 443016130.7850402,
+    "createdAt": "2023-07-12T13:07:19.017Z"
+  },
+  {
+    "_id": "050045e7-2e0f-4753-af3d-a2c0373d0424",
+    "name": "Company 17",
+    "industry": "OXncnT3hsSvl",
+    "foundedYear": 1998,
+    "isPublic": true,
+    "revenue": 106035699.63439618,
+    "createdAt": "2021-03-30T01:24:21.087Z"
+  },
+  {
+    "_id": "c86ebb83-7442-4e19-98c0-68980bc9dc64",
+    "name": "Company 18",
+    "industry": "pYTowtYLzLyB",
+    "foundedYear": 2018,
+    "isPublic": true,
+    "revenue": 245449484.8380097,
+    "createdAt": "2020-02-28T20:34:17.007Z"
+  },
+  {
+    "_id": "f068faa8-0b19-4a21-b499-80deade63ba0",
+    "name": "Company 19",
+    "industry": "7ljRuojnbjWU",
+    "foundedYear": 1999,
+    "isPublic": true,
+    "revenue": 77433826.40534243,
+    "createdAt": "2023-05-14T16:30:17.136Z"
+  },
+  {
+    "_id": "63c9df0c-1e93-4e05-909a-c1624ffe88a0",
+    "name": "Company 20",
+    "industry": "ejzU7n9zrC9c",
+    "foundedYear": 1999,
+    "isPublic": false,
+    "revenue": 548429644.8560033,
+    "createdAt": "2023-08-10T02:57:35.579Z"
+  }
+]

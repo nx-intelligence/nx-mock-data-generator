@@ -1,0 +1,452 @@
+[
+  {
+    "_id": "c6057dae-0c02-41a2-b093-dba974afd587",
+    "name": "Department 1",
+    "companyId": "e509a0fc-48b6-454b-9f8b-5091bd431de3",
+    "budget": 4556833.994061752,
+    "headCount": 54,
+    "isActive": true,
+    "establishedDate": "2021-03-02T09:41:04.954Z"
+  },
+  {
+    "_id": "7a7c910f-8438-4074-befe-52b4a0937895",
+    "name": "Department 2",
+    "companyId": "fea3b20f-30ca-4746-8384-46f73e6de2dc",
+    "budget": 1172791.9250683293,
+    "headCount": 115,
+    "isActive": false,
+    "establishedDate": "2023-02-23T21:50:57.389Z"
+  },
+  {
+    "_id": "d2d3e771-bfdf-455c-9691-d60f77150bc0",
+    "name": "Department 3",
+    "companyId": "fea3b20f-30ca-4746-8384-46f73e6de2dc",
+    "budget": 1525957.2287916115,
+    "headCount": 102,
+    "isActive": true,
+    "establishedDate": "2021-11-12T03:24:31.670Z"
+  },
+  {
+    "_id": "5d5ee471-4e04-4bfa-b8b2-f9f316f2236f",
+    "name": "Department 4",
+    "companyId": "050045e7-2e0f-4753-af3d-a2c0373d0424",
+    "budget": 3073680.0894800066,
+    "headCount": 95,
+    "isActive": false,
+    "establishedDate": "2022-03-11T19:57:41.863Z"
+  },
+  {
+    "_id": "e7e8c4b7-deda-41a7-8511-320e3e7d81e4",
+    "name": "Department 5",
+    "companyId": "8ac27127-dbed-40f2-9246-1e7a2ecd5efb",
+    "budget": 4287361.180722032,
+    "headCount": 64,
+    "isActive": false,
+    "establishedDate": "2023-05-31T02:00:01.301Z"
+  },
+  {
+    "_id": "1800f878-bb32-48e3-8ba5-a8e92eddf97a",
+    "name": "Department 6",
+    "companyId": "a5d65323-368d-4d2f-a6b5-60fe37171b87",
+    "budget": 3202926.165008447,
+    "headCount": 39,
+    "isActive": true,
+    "establishedDate": "2023-07-23T06:38:30.141Z"
+  },
+  {
+    "_id": "b2f99d2c-3499-4d58-b32e-3107494e6676",
+    "name": "Department 7",
+    "companyId": "deae9245-61da-4922-8e8e-9add587735eb",
+    "budget": 4102231.890310725,
+    "headCount": 124,
+    "isActive": false,
+    "establishedDate": "2022-10-08T19:13:41.979Z"
+  },
+  {
+    "_id": "c1a2fe6e-90fa-4cb0-977f-6380b77a9ffe",
+    "name": "Department 8",
+    "companyId": "7557053f-f017-4410-85ce-31a5dcc1de64",
+    "budget": 564224.1003583876,
+    "headCount": 73,
+    "isActive": true,
+    "establishedDate": "2021-10-31T09:17:05.857Z"
+  },
+  {
+    "_id": "a11d9fb8-a2ee-4c9e-b62c-f01124e08a11",
+    "name": "Department 9",
+    "companyId": "63c9df0c-1e93-4e05-909a-c1624ffe88a0",
+    "budget": 2292558.991311019,
+    "headCount": 31,
+    "isActive": false,
+    "establishedDate": "2022-07-18T15:54:00.298Z"
+  },
+  {
+    "_id": "c2e54664-4717-4e86-b868-734af6b9ed79",
+    "name": "Department 10",
+    "companyId": "9b149395-5c18-4a3f-afe4-3749d4e000f4",
+    "budget": 3536665.526252495,
+    "headCount": 137,
+    "isActive": true,
+    "establishedDate": "2021-02-23T17:38:14.501Z"
+  },
+  {
+    "_id": "4b543aa0-8381-4bc5-af10-86b98d8b1c10",
+    "name": "Department 11",
+    "companyId": "a5d65323-368d-4d2f-a6b5-60fe37171b87",
+    "budget": 1641827.61992601,
+    "headCount": 199,
+    "isActive": false,
+    "establishedDate": "2022-02-19T22:55:56.864Z"
+  },
+  {
+    "_id": "44080225-5f8c-46b7-87f5-4650a6762883",
+    "name": "Department 12",
+    "companyId": "8d4613b6-0fac-4422-b841-48bbfdb7c774",
+    "budget": 3347099.857802941,
+    "headCount": 41,
+    "isActive": false,
+    "establishedDate": "2022-12-12T12:32:52.944Z"
+  },
+  {
+    "_id": "2e970de7-3e4f-4326-af1a-c5ef58ffea82",
+    "name": "Department 13",
+    "companyId": "70d58c81-c374-40e7-8e4f-16d4a400bf60",
+    "budget": 2376365.5059954547,
+    "headCount": 21,
+    "isActive": false,
+    "establishedDate": "2023-05-07T04:40:30.514Z"
+  },
+  {
+    "_id": "ec30fdce-5b2e-4b82-82c2-28def45828c9",
+    "name": "Department 14",
+    "companyId": "c86ebb83-7442-4e19-98c0-68980bc9dc64",
+    "budget": 321733.1013809925,
+    "headCount": 7,
+    "isActive": false,
+    "establishedDate": "2021-09-27T12:46:07.820Z"
+  },
+  {
+    "_id": "f2feae48-2150-4107-aee9-508ac3bb0350",
+    "name": "Department 15",
+    "companyId": "deae9245-61da-4922-8e8e-9add587735eb",
+    "budget": 4185360.1651900467,
+    "headCount": 159,
+    "isActive": true,
+    "establishedDate": "2023-01-22T22:00:57.311Z"
+  },
+  {
+    "_id": "a1447099-f7f7-46c4-b248-4559e71a8cb9",
+    "name": "Department 16",
+    "companyId": "c86ebb83-7442-4e19-98c0-68980bc9dc64",
+    "budget": 1942533.8774970027,
+    "headCount": 101,
+    "isActive": true,
+    "establishedDate": "2022-10-26T00:27:38.982Z"
+  },
+  {
+    "_id": "e9c65aff-6279-46fa-a674-aec96cb01dd9",
+    "name": "Department 17",
+    "companyId": "f068faa8-0b19-4a21-b499-80deade63ba0",
+    "budget": 4655889.342472165,
+    "headCount": 51,
+    "isActive": true,
+    "establishedDate": "2023-04-28T02:56:01.007Z"
+  },
+  {
+    "_id": "2275075a-db9f-44cd-990b-a7cc25bb9734",
+    "name": "Department 18",
+    "companyId": "b0bfc1ec-345a-4368-aaae-0a062abf60ba",
+    "budget": 1008825.8861712223,
+    "headCount": 142,
+    "isActive": true,
+    "establishedDate": "2022-08-31T00:39:59.574Z"
+  },
+  {
+    "_id": "393327b8-87d3-4edc-b9fe-17a4ba8e9b23",
+    "name": "Department 19",
+    "companyId": "8ac27127-dbed-40f2-9246-1e7a2ecd5efb",
+    "budget": 900233.6904163489,
+    "headCount": 97,
+    "isActive": false,
+    "establishedDate": "2022-05-21T11:56:45.544Z"
+  },
+  {
+    "_id": "036bbae5-10ec-4742-90a7-5a03def59355",
+    "name": "Department 20",
+    "companyId": "fea3b20f-30ca-4746-8384-46f73e6de2dc",
+    "budget": 4328913.008151033,
+    "headCount": 166,
+    "isActive": false,
+    "establishedDate": "2023-08-08T16:01:47.057Z"
+  },
+  {
+    "_id": "65eca4bb-ec38-4fff-b50d-e995721df109",
+    "name": "Department 21",
+    "companyId": "050045e7-2e0f-4753-af3d-a2c0373d0424",
+    "budget": 3233637.749962725,
+    "headCount": 68,
+    "isActive": false,
+    "establishedDate": "2022-12-31T03:29:45.367Z"
+  },
+  {
+    "_id": "ebcc298b-f067-47e6-8fa7-1aadd3a15427",
+    "name": "Department 22",
+    "companyId": "050045e7-2e0f-4753-af3d-a2c0373d0424",
+    "budget": 892598.0258729147,
+    "headCount": 193,
+    "isActive": false,
+    "establishedDate": "2023-07-05T19:56:59.725Z"
+  },
+  {
+    "_id": "88d368b5-6059-4313-9c16-f6f3b3e1f699",
+    "name": "Department 23",
+    "companyId": "fea3b20f-30ca-4746-8384-46f73e6de2dc",
+    "budget": 2702825.78259044,
+    "headCount": 102,
+    "isActive": false,
+    "establishedDate": "2023-06-22T09:09:28.842Z"
+  },
+  {
+    "_id": "71385151-1a91-4684-8876-2817100b2500",
+    "name": "Department 24",
+    "companyId": "63c9df0c-1e93-4e05-909a-c1624ffe88a0",
+    "budget": 1687646.551533013,
+    "headCount": 195,
+    "isActive": false,
+    "establishedDate": "2023-08-07T01:04:35.460Z"
+  },
+  {
+    "_id": "e7072015-e321-4ba0-9d28-fca7bcd96a90",
+    "name": "Department 25",
+    "companyId": "e509a0fc-48b6-454b-9f8b-5091bd431de3",
+    "budget": 4202969.035645567,
+    "headCount": 131,
+    "isActive": true,
+    "establishedDate": "2022-07-30T03:54:37.757Z"
+  },
+  {
+    "_id": "992c24c1-092c-40e7-b2b2-8dfe36bb9a84",
+    "name": "Department 26",
+    "companyId": "f5c69a67-a0e3-40ce-872d-f6b8350775c0",
+    "budget": 3036457.3854652722,
+    "headCount": 26,
+    "isActive": true,
+    "establishedDate": "2022-07-01T11:39:55.184Z"
+  },
+  {
+    "_id": "0b806b9f-38d2-4653-9c69-43b82e1d8d7c",
+    "name": "Department 27",
+    "companyId": "3dd9d154-2de5-4196-a91b-0f3fed9dacec",
+    "budget": 2496716.8566372776,
+    "headCount": 72,
+    "isActive": false,
+    "establishedDate": "2022-12-21T05:58:16.493Z"
+  },
+  {
+    "_id": "c9cdbbc3-6f81-4548-b021-1eabc47d9f0c",
+    "name": "Department 28",
+    "companyId": "f068faa8-0b19-4a21-b499-80deade63ba0",
+    "budget": 2537420.542802614,
+    "headCount": 59,
+    "isActive": true,
+    "establishedDate": "2023-01-09T12:19:03.524Z"
+  },
+  {
+    "_id": "85a50c74-c89b-491f-949f-1cbdd7da0eb5",
+    "name": "Department 29",
+    "companyId": "f5c69a67-a0e3-40ce-872d-f6b8350775c0",
+    "budget": 388554.18958165246,
+    "headCount": 92,
+    "isActive": true,
+    "establishedDate": "2023-11-08T12:12:58.725Z"
+  },
+  {
+    "_id": "3818ec82-c651-466d-8ebb-8213fb98a242",
+    "name": "Department 30",
+    "companyId": "3dd9d154-2de5-4196-a91b-0f3fed9dacec",
+    "budget": 4950999.918582981,
+    "headCount": 18,
+    "isActive": false,
+    "establishedDate": "2022-11-20T05:03:20.449Z"
+  },
+  {
+    "_id": "f6fda844-23e9-4858-81b9-d085af800781",
+    "name": "Department 31",
+    "companyId": "dce6a99d-ea7b-49a7-ac77-3084e0896a9b",
+    "budget": 2697588.846711034,
+    "headCount": 108,
+    "isActive": false,
+    "establishedDate": "2022-07-01T02:00:09.791Z"
+  },
+  {
+    "_id": "653a082c-1c4b-47ba-99ae-ff2561c871db",
+    "name": "Department 32",
+    "companyId": "3dd9d154-2de5-4196-a91b-0f3fed9dacec",
+    "budget": 3923351.3738591443,
+    "headCount": 153,
+    "isActive": false,
+    "establishedDate": "2022-11-21T09:23:15.737Z"
+  },
+  {
+    "_id": "555309f7-ded5-433f-a5f2-1e937cfef945",
+    "name": "Department 33",
+    "companyId": "b0bfc1ec-345a-4368-aaae-0a062abf60ba",
+    "budget": 4965049.928606928,
+    "headCount": 182,
+    "isActive": true,
+    "establishedDate": "2022-10-12T03:41:36.861Z"
+  },
+  {
+    "_id": "bab3d566-5118-497e-8250-98281c64d15b",
+    "name": "Department 34",
+    "companyId": "050045e7-2e0f-4753-af3d-a2c0373d0424",
+    "budget": 2006483.2397949824,
+    "headCount": 180,
+    "isActive": true,
+    "establishedDate": "2021-06-18T05:19:35.349Z"
+  },
+  {
+    "_id": "763b7bf5-13ee-40ea-a470-146296b5132c",
+    "name": "Department 35",
+    "companyId": "f068faa8-0b19-4a21-b499-80deade63ba0",
+    "budget": 4148230.93065496,
+    "headCount": 35,
+    "isActive": false,
+    "establishedDate": "2023-10-12T23:03:56.417Z"
+  },
+  {
+    "_id": "d989b564-4b71-4fad-9370-1e010ea84ec6",
+    "name": "Department 36",
+    "companyId": "36be4255-e306-426b-a923-a3aca71c696f",
+    "budget": 4277948.242859042,
+    "headCount": 125,
+    "isActive": false,
+    "establishedDate": "2023-07-26T06:01:43.499Z"
+  },
+  {
+    "_id": "b14dbf2c-b9b3-45e4-9060-6ac8e5bbd69d",
+    "name": "Department 37",
+    "companyId": "deae9245-61da-4922-8e8e-9add587735eb",
+    "budget": 2248664.4091010564,
+    "headCount": 40,
+    "isActive": true,
+    "establishedDate": "2023-08-13T06:37:31.104Z"
+  },
+  {
+    "_id": "80a14df0-eb1e-4d0f-9430-b78c9ea85fcd",
+    "name": "Department 38",
+    "companyId": "8ac27127-dbed-40f2-9246-1e7a2ecd5efb",
+    "budget": 4595528.017539707,
+    "headCount": 33,
+    "isActive": true,
+    "establishedDate": "2021-03-31T14:49:35.932Z"
+  },
+  {
+    "_id": "9a16fb5e-a8f6-405a-9646-41173f3ab6b0",
+    "name": "Department 39",
+    "companyId": "8ac27127-dbed-40f2-9246-1e7a2ecd5efb",
+    "budget": 3502117.3028066624,
+    "headCount": 55,
+    "isActive": true,
+    "establishedDate": "2023-03-14T08:32:31.071Z"
+  },
+  {
+    "_id": "e3d3ceaa-e252-482d-a3e5-caf3bc3b9f35",
+    "name": "Department 40",
+    "companyId": "050045e7-2e0f-4753-af3d-a2c0373d0424",
+    "budget": 1651094.9633919185,
+    "headCount": 162,
+    "isActive": true,
+    "establishedDate": "2023-02-25T12:06:32.825Z"
+  },
+  {
+    "_id": "cece5349-2736-4656-9103-7fd9198dd545",
+    "name": "Department 41",
+    "companyId": "8ac27127-dbed-40f2-9246-1e7a2ecd5efb",
+    "budget": 1829531.1725869582,
+    "headCount": 168,
+    "isActive": true,
+    "establishedDate": "2023-08-12T04:09:05.035Z"
+  },
+  {
+    "_id": "d1708dd1-65c9-446c-848d-8f4652dd08b3",
+    "name": "Department 42",
+    "companyId": "b0bfc1ec-345a-4368-aaae-0a062abf60ba",
+    "budget": 3284962.3294541994,
+    "headCount": 71,
+    "isActive": false,
+    "establishedDate": "2021-08-09T11:25:21.814Z"
+  },
+  {
+    "_id": "d9a5598a-3082-4c6b-89e1-f5db67c5a8f9",
+    "name": "Department 43",
+    "companyId": "65b9caf8-8e51-4a49-8411-5f30aeae02bf",
+    "budget": 2484938.932949191,
+    "headCount": 186,
+    "isActive": true,
+    "establishedDate": "2023-09-18T02:15:34.150Z"
+  },
+  {
+    "_id": "fbddb432-4c3b-4ba1-8fca-eff0ed47517e",
+    "name": "Department 44",
+    "companyId": "70d58c81-c374-40e7-8e4f-16d4a400bf60",
+    "budget": 1589192.1696795851,
+    "headCount": 90,
+    "isActive": false,
+    "establishedDate": "2021-10-06T12:13:17.334Z"
+  },
+  {
+    "_id": "e821c1ab-60f3-4da3-b3b8-95e09b50cfee",
+    "name": "Department 45",
+    "companyId": "e509a0fc-48b6-454b-9f8b-5091bd431de3",
+    "budget": 1317130.3436576591,
+    "headCount": 59,
+    "isActive": false,
+    "establishedDate": "2021-06-10T18:28:19.436Z"
+  },
+  {
+    "_id": "e4c716ba-ef10-4592-a977-9cc16ad1bc19",
+    "name": "Department 46",
+    "companyId": "c86ebb83-7442-4e19-98c0-68980bc9dc64",
+    "budget": 2393674.131894907,
+    "headCount": 155,
+    "isActive": false,
+    "establishedDate": "2022-05-03T09:55:24.243Z"
+  },
+  {
+    "_id": "17f80895-6778-4722-a92e-d31d4b15ff96",
+    "name": "Department 47",
+    "companyId": "70d58c81-c374-40e7-8e4f-16d4a400bf60",
+    "budget": 2698827.7697579497,
+    "headCount": 131,
+    "isActive": false,
+    "establishedDate": "2021-02-01T00:18:20.277Z"
+  },
+  {
+    "_id": "33a88a97-f560-4005-9b1b-70fcebe2c96e",
+    "name": "Department 48",
+    "companyId": "f068faa8-0b19-4a21-b499-80deade63ba0",
+    "budget": 4426753.255792918,
+    "headCount": 162,
+    "isActive": true,
+    "establishedDate": "2022-05-05T09:04:04.345Z"
+  },
+  {
+    "_id": "b385feaf-4d2d-4aec-a5c0-dd1cbc7c434d",
+    "name": "Department 49",
+    "companyId": "8ac27127-dbed-40f2-9246-1e7a2ecd5efb",
+    "budget": 2942375.0525389146,
+    "headCount": 155,
+    "isActive": false,
+    "establishedDate": "2023-08-21T00:18:24.810Z"
+  },
+  {
+    "_id": "79314db8-da45-4bc2-8fc7-b6f50d798140",
+    "name": "Department 50",
+    "companyId": "fea3b20f-30ca-4746-8384-46f73e6de2dc",
+    "budget": 3313232.1363926805,
+    "headCount": 118,
+    "isActive": true,
+    "establishedDate": "2021-08-29T13:36:51.018Z"
+  }
+]

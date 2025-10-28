@@ -1,0 +1,59 @@
+{
+  "collections": [
+    {
+      "name": "companies",
+      "count": 20,
+      "fields": [
+        { "name": "_id", "type": "uuid" },
+        { "name": "name", "type": "entityName", "options": { "entityType": "Company" } },
+        { "name": "industry", "type": "string", "options": { "length": 12 } },
+        { "name": "foundedYear", "type": "number", "options": { "min": 1990, "max": 2020 } },
+        { "name": "isPublic", "type": "boolean" },
+        { "name": "revenue", "type": "number", "options": { "min": 1000000, "max": 1000000000, "decimal": true } },
+        { "name": "createdAt", "type": "date", "options": { "startDate": "2020-01-01", "endDate": "2024-01-01" } }
+      ]
+    },
+    {
+      "name": "departments",
+      "count": 50,
+      "fields": [
+        { "name": "_id", "type": "uuid" },
+        { "name": "name", "type": "entityName", "options": { "entityType": "Department" } },
+        { "name": "companyId", "type": "foreignKey", "options": { "references": "companies" } },
+        { "name": "budget", "type": "number", "options": { "min": 50000, "max": 5000000, "decimal": true } },
+        { "name": "headCount", "type": "number", "options": { "min": 5, "max": 200 } },
+        { "name": "isActive", "type": "boolean" },
+        { "name": "establishedDate", "type": "date", "options": { "startDate": "2021-01-01", "endDate": "2024-01-01" } }
+      ]
+    },
+    {
+      "name": "employees",
+      "count": 80,
+      "fields": [
+        { "name": "_id", "type": "uuid" },
+        { "name": "name", "type": "entityName", "options": { "entityType": "Employee" } },
+        { "name": "departmentId", "type": "foreignKey", "options": { "references": "departments" } },
+        { "name": "position", "type": "string", "options": { "length": 15 } },
+        { "name": "salary", "type": "number", "options": { "min": 30000, "max": 200000, "decimal": true } },
+        { "name": "hireDate", "type": "date", "options": { "startDate": "2022-01-01", "endDate": "2024-01-01" } },
+        { "name": "isFullTime", "type": "boolean" },
+        { "name": "performanceRating", "type": "number", "options": { "min": 1, "max": 5, "decimal": true } }
+      ]
+    },
+    {
+      "name": "projects",
+      "count": 50,
+      "fields": [
+        { "name": "_id", "type": "uuid" },
+        { "name": "title", "type": "entityName", "options": { "entityType": "Project" } },
+        { "name": "employeeId", "type": "foreignKey", "options": { "references": "employees" } },
+        { "name": "status", "type": "string", "options": { "length": 10 } },
+        { "name": "budget", "type": "number", "options": { "min": 10000, "max": 500000, "decimal": true } },
+        { "name": "startDate", "type": "date", "options": { "startDate": "2023-01-01", "endDate": "2024-01-01" } },
+        { "name": "endDate", "type": "date", "options": { "startDate": "2023-06-01", "endDate": "2024-12-31" } },
+        { "name": "isCompleted", "type": "boolean" },
+        { "name": "priority", "type": "number", "options": { "min": 1, "max": 3 } }
+      ]
+    }
+  ]
+}

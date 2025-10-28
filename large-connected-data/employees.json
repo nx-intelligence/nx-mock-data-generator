@@ -1,0 +1,802 @@
+[
+  {
+    "_id": "45d6db35-91be-48a0-b046-1990093cc0fc",
+    "name": "Employee 1",
+    "departmentId": "80a14df0-eb1e-4d0f-9430-b78c9ea85fcd",
+    "position": "KCnbUkb2o3k6UFo",
+    "salary": 54179.36085910587,
+    "hireDate": "2023-05-16T20:51:16.837Z",
+    "isFullTime": false,
+    "performanceRating": 3.0510272201988062
+  },
+  {
+    "_id": "5be9f86d-3df7-450d-99fe-6aed990a20e7",
+    "name": "Employee 2",
+    "departmentId": "ec30fdce-5b2e-4b82-82c2-28def45828c9",
+    "position": "wu6DP8o29YiRSY6",
+    "salary": 167056.97064562488,
+    "hireDate": "2023-03-16T08:23:34.909Z",
+    "isFullTime": false,
+    "performanceRating": 1.4429150181482617
+  },
+  {
+    "_id": "e12da4ed-3116-4f40-bf7b-9938c2f2c31f",
+    "name": "Employee 3",
+    "departmentId": "c6057dae-0c02-41a2-b093-dba974afd587",
+    "position": "OoXXiCfXOYqY7zr",
+    "salary": 171011.09616043288,
+    "hireDate": "2022-02-21T18:47:26.505Z",
+    "isFullTime": false,
+    "performanceRating": 3.2923213872103316
+  },
+  {
+    "_id": "475e52ba-ca78-4219-8ae2-b41450716968",
+    "name": "Employee 4",
+    "departmentId": "d989b564-4b71-4fad-9370-1e010ea84ec6",
+    "position": "3ha5NSdrgGjr5iK",
+    "salary": 130298.04391684625,
+    "hireDate": "2023-03-01T09:16:06.582Z",
+    "isFullTime": true,
+    "performanceRating": 1.1110700754735117
+  },
+  {
+    "_id": "8eff13e0-5b0b-42d0-acd5-d93869bd7101",
+    "name": "Employee 5",
+    "departmentId": "bab3d566-5118-497e-8250-98281c64d15b",
+    "position": "CkS5ipYuKkIW5qY",
+    "salary": 107329.18939591537,
+    "hireDate": "2022-03-10T01:03:35.386Z",
+    "isFullTime": false,
+    "performanceRating": 1.623251280225329
+  },
+  {
+    "_id": "015d7057-6a98-4e80-97cb-c1b2c2187a52",
+    "name": "Employee 6",
+    "departmentId": "85a50c74-c89b-491f-949f-1cbdd7da0eb5",
+    "position": "hSdgdE2KPXhVXmI",
+    "salary": 146340.59816665732,
+    "hireDate": "2022-11-07T14:33:20.486Z",
+    "isFullTime": true,
+    "performanceRating": 1.578104642873818
+  },
+  {
+    "_id": "25f30adb-c561-41a0-bcff-40a7df9bfd3a",
+    "name": "Employee 7",
+    "departmentId": "ebcc298b-f067-47e6-8fa7-1aadd3a15427",
+    "position": "iIhBZLYStrh0iNb",
+    "salary": 163650.04700924034,
+    "hireDate": "2023-05-15T12:54:29.035Z",
+    "isFullTime": false,
+    "performanceRating": 1.8652945888960586
+  },
+  {
+    "_id": "2de96d1d-5950-4bfe-9dd4-6671e2a179c9",
+    "name": "Employee 8",
+    "departmentId": "65eca4bb-ec38-4fff-b50d-e995721df109",
+    "position": "ik8fcofRPLBcJ6s",
+    "salary": 77160.41557852365,
+    "hireDate": "2022-11-19T04:29:25.680Z",
+    "isFullTime": false,
+    "performanceRating": 4.54983676797208
+  },
+  {
+    "_id": "47b1e87e-d0ab-48e7-9e5a-0b10ac601771",
+    "name": "Employee 9",
+    "departmentId": "b385feaf-4d2d-4aec-a5c0-dd1cbc7c434d",
+    "position": "oanIhZ1DbN6Ga0D",
+    "salary": 36401.58974510071,
+    "hireDate": "2023-01-07T21:39:15.076Z",
+    "isFullTime": true,
+    "performanceRating": 2.5126723842753043
+  },
+  {
+    "_id": "65fb8179-5199-4976-bb83-4cdb0d289498",
+    "name": "Employee 10",
+    "departmentId": "33a88a97-f560-4005-9b1b-70fcebe2c96e",
+    "position": "xkidIFH5xwvLQdn",
+    "salary": 107341.26583447402,
+    "hireDate": "2023-01-13T04:12:25.827Z",
+    "isFullTime": false,
+    "performanceRating": 3.9358376808815585
+  },
+  {
+    "_id": "cd387c90-3ed6-4d0c-be1b-9612a6762173",
+    "name": "Employee 11",
+    "departmentId": "e7072015-e321-4ba0-9d28-fca7bcd96a90",
+    "position": "Ucd7EmO4roe7LPl",
+    "salary": 133400.52294097515,
+    "hireDate": "2023-07-22T09:38:53.055Z",
+    "isFullTime": true,
+    "performanceRating": 3.379042746468423
+  },
+  {
+    "_id": "9db7d098-e5cb-46af-873c-93645d80f405",
+    "name": "Employee 12",
+    "departmentId": "e7e8c4b7-deda-41a7-8511-320e3e7d81e4",
+    "position": "zNwDMmNrFVMSJNb",
+    "salary": 47549.249299278395,
+    "hireDate": "2022-02-09T06:01:00.731Z",
+    "isFullTime": true,
+    "performanceRating": 4.258486118968852
+  },
+  {
+    "_id": "40da4599-6adc-4b35-84ac-e7d74a6a0ebb",
+    "name": "Employee 13",
+    "departmentId": "c9cdbbc3-6f81-4548-b021-1eabc47d9f0c",
+    "position": "pNHaySkfYO5k5Ks",
+    "salary": 180233.40874151708,
+    "hireDate": "2023-03-09T16:56:58.295Z",
+    "isFullTime": true,
+    "performanceRating": 2.287839402757145
+  },
+  {
+    "_id": "cf57758d-8828-4322-9c55-05d9a435c4f5",
+    "name": "Employee 14",
+    "departmentId": "2e970de7-3e4f-4326-af1a-c5ef58ffea82",
+    "position": "eu1xGtrkNfILQJg",
+    "salary": 165677.67672152372,
+    "hireDate": "2022-02-11T22:12:21.586Z",
+    "isFullTime": true,
+    "performanceRating": 3.809264535530219
+  },
+  {
+    "_id": "aeadf7ae-8756-456e-bb30-f10da07a521d",
+    "name": "Employee 15",
+    "departmentId": "036bbae5-10ec-4742-90a7-5a03def59355",
+    "position": "NTp9RsNc6cLihSO",
+    "salary": 50016.40237085767,
+    "hireDate": "2022-05-19T20:39:53.952Z",
+    "isFullTime": true,
+    "performanceRating": 1.8066588207870433
+  },
+  {
+    "_id": "928b97ed-45f7-441b-8654-4315daa4c152",
+    "name": "Employee 16",
+    "departmentId": "fbddb432-4c3b-4ba1-8fca-eff0ed47517e",
+    "position": "ALtLNgwtoyWUaI0",
+    "salary": 122895.72178725517,
+    "hireDate": "2023-05-18T09:35:29.775Z",
+    "isFullTime": false,
+    "performanceRating": 4.895624080652448
+  },
+  {
+    "_id": "32f75e76-feba-4ce8-9687-2382dd61849b",
+    "name": "Employee 17",
+    "departmentId": "f6fda844-23e9-4858-81b9-d085af800781",
+    "position": "msPiNWnzpZMIunm",
+    "salary": 54893.28717304795,
+    "hireDate": "2023-11-10T21:00:53.935Z",
+    "isFullTime": false,
+    "performanceRating": 1.572450216336053
+  },
+  {
+    "_id": "1ded0e94-fa7d-4578-9d1e-704011a35201",
+    "name": "Employee 18",
+    "departmentId": "555309f7-ded5-433f-a5f2-1e937cfef945",
+    "position": "eyFraoO3QUiL7iL",
+    "salary": 38644.31677897886,
+    "hireDate": "2022-01-31T06:58:23.981Z",
+    "isFullTime": false,
+    "performanceRating": 4.745696778316665
+  },
+  {
+    "_id": "1e3327da-8286-42eb-84c6-9399d48f2168",
+    "name": "Employee 19",
+    "departmentId": "bab3d566-5118-497e-8250-98281c64d15b",
+    "position": "mZbcy982u9XRsaP",
+    "salary": 30633.323382734005,
+    "hireDate": "2022-12-22T13:04:40.109Z",
+    "isFullTime": true,
+    "performanceRating": 2.661585396750528
+  },
+  {
+    "_id": "2db02b7b-0d8b-40ee-bbb2-2adbfb4f56bc",
+    "name": "Employee 20",
+    "departmentId": "bab3d566-5118-497e-8250-98281c64d15b",
+    "position": "jkqHQF9lcm34FBR",
+    "salary": 126333.926784099,
+    "hireDate": "2023-06-02T15:05:02.975Z",
+    "isFullTime": false,
+    "performanceRating": 3.8780668736077137
+  },
+  {
+    "_id": "bc292a65-4e64-4470-b0f0-05bea59185f6",
+    "name": "Employee 21",
+    "departmentId": "c1a2fe6e-90fa-4cb0-977f-6380b77a9ffe",
+    "position": "JAhVGMuZRbV0zeG",
+    "salary": 84835.03402076442,
+    "hireDate": "2022-08-15T18:00:48.710Z",
+    "isFullTime": false,
+    "performanceRating": 4.7182398968582095
+  },
+  {
+    "_id": "cb54bbc2-f9a0-4f3f-b395-b6c8bd67c1b7",
+    "name": "Employee 22",
+    "departmentId": "c2e54664-4717-4e86-b868-734af6b9ed79",
+    "position": "jrXKgoFcHr2NNmJ",
+    "salary": 184218.73484125882,
+    "hireDate": "2022-11-11T10:58:16.973Z",
+    "isFullTime": true,
+    "performanceRating": 2.8269097242567485
+  },
+  {
+    "_id": "de814353-a7e5-4b92-8329-04e2fcfd7e7e",
+    "name": "Employee 23",
+    "departmentId": "65eca4bb-ec38-4fff-b50d-e995721df109",
+    "position": "6TC3xHzbWQIyNzG",
+    "salary": 171603.44705912436,
+    "hireDate": "2023-03-29T23:07:43.800Z",
+    "isFullTime": true,
+    "performanceRating": 4.392040295107031
+  },
+  {
+    "_id": "acdc5ac2-b233-4b67-b238-fc09d79289ae",
+    "name": "Employee 24",
+    "departmentId": "ec30fdce-5b2e-4b82-82c2-28def45828c9",
+    "position": "0LOkckLeXblnseY",
+    "salary": 97391.8967347727,
+    "hireDate": "2023-04-30T07:49:00.112Z",
+    "isFullTime": false,
+    "performanceRating": 3.598072845132413
+  },
+  {
+    "_id": "789640a9-39a5-4490-b0d6-4e4418e065c5",
+    "name": "Employee 25",
+    "departmentId": "cece5349-2736-4656-9103-7fd9198dd545",
+    "position": "fbHDLntYHpS4dYZ",
+    "salary": 164340.5202088475,
+    "hireDate": "2023-02-11T04:13:24.314Z",
+    "isFullTime": false,
+    "performanceRating": 4.795744783735602
+  },
+  {
+    "_id": "77a0e29a-cf63-42b4-ad60-580d9c3e9996",
+    "name": "Employee 26",
+    "departmentId": "0b806b9f-38d2-4653-9c69-43b82e1d8d7c",
+    "position": "fIyH4SP6EuHBsDX",
+    "salary": 162525.75566922792,
+    "hireDate": "2023-01-14T02:14:04.850Z",
+    "isFullTime": true,
+    "performanceRating": 3.4330377813925974
+  },
+  {
+    "_id": "9ea57bb1-67d9-4ca3-a9fe-893bec94da65",
+    "name": "Employee 27",
+    "departmentId": "71385151-1a91-4684-8876-2817100b2500",
+    "position": "utDqmbirBeuiXtJ",
+    "salary": 151716.977043697,
+    "hireDate": "2022-02-17T02:15:05.610Z",
+    "isFullTime": true,
+    "performanceRating": 3.3265583677667054
+  },
+  {
+    "_id": "513a85ec-f4d4-4972-bf69-8ddc86aee582",
+    "name": "Employee 28",
+    "departmentId": "d1708dd1-65c9-446c-848d-8f4652dd08b3",
+    "position": "AzTWy71hgFbllKE",
+    "salary": 188209.11786925318,
+    "hireDate": "2023-01-11T20:39:05.939Z",
+    "isFullTime": false,
+    "performanceRating": 1.7465315975784224
+  },
+  {
+    "_id": "d07dee48-88ba-437b-815b-bb24641fee9f",
+    "name": "Employee 29",
+    "departmentId": "80a14df0-eb1e-4d0f-9430-b78c9ea85fcd",
+    "position": "puSEw4aH6a3B83s",
+    "salary": 81109.3671413706,
+    "hireDate": "2023-09-22T16:47:51.805Z",
+    "isFullTime": true,
+    "performanceRating": 3.141151951270478
+  },
+  {
+    "_id": "a65e6064-6b59-4655-b9e9-1fbcba1aa519",
+    "name": "Employee 30",
+    "departmentId": "cece5349-2736-4656-9103-7fd9198dd545",
+    "position": "6met13TJVIKdIWE",
+    "salary": 140345.40834791385,
+    "hireDate": "2023-09-28T03:22:49.731Z",
+    "isFullTime": false,
+    "performanceRating": 3.5124963816116814
+  },
+  {
+    "_id": "ed98c0bf-d12f-46dd-8170-1c006ebe30dc",
+    "name": "Employee 31",
+    "departmentId": "4b543aa0-8381-4bc5-af10-86b98d8b1c10",
+    "position": "BPBr06yIvHMnzWn",
+    "salary": 96891.70414733673,
+    "hireDate": "2023-04-16T17:30:35.779Z",
+    "isFullTime": true,
+    "performanceRating": 2.087223864111249
+  },
+  {
+    "_id": "b38f2840-26f0-4bf3-9a44-7ad38928739a",
+    "name": "Employee 32",
+    "departmentId": "bab3d566-5118-497e-8250-98281c64d15b",
+    "position": "Kexe6xwngXz9NgX",
+    "salary": 183011.2280546756,
+    "hireDate": "2023-09-04T17:45:35.491Z",
+    "isFullTime": false,
+    "performanceRating": 2.458022130136114
+  },
+  {
+    "_id": "8cd6e5d3-1c53-4b0d-b30d-9aec32a50e46",
+    "name": "Employee 33",
+    "departmentId": "79314db8-da45-4bc2-8fc7-b6f50d798140",
+    "position": "doJ4OoFpDt8qevt",
+    "salary": 122317.81866150536,
+    "hireDate": "2023-04-05T12:24:34.060Z",
+    "isFullTime": false,
+    "performanceRating": 4.802883147278109
+  },
+  {
+    "_id": "27a45ddc-b87d-4a1b-90c2-43d4c13e8dee",
+    "name": "Employee 34",
+    "departmentId": "f6fda844-23e9-4858-81b9-d085af800781",
+    "position": "REVGWW7SUatOajh",
+    "salary": 190327.0956187562,
+    "hireDate": "2023-11-21T06:53:43.572Z",
+    "isFullTime": false,
+    "performanceRating": 2.9727179080982795
+  },
+  {
+    "_id": "dc5b19e0-51e4-4cf2-aa6b-77f84dc1aa99",
+    "name": "Employee 35",
+    "departmentId": "653a082c-1c4b-47ba-99ae-ff2561c871db",
+    "position": "grZiFQD1HJFBiHU",
+    "salary": 74316.99225729171,
+    "hireDate": "2023-11-05T10:53:21.923Z",
+    "isFullTime": false,
+    "performanceRating": 4.9318297803990125
+  },
+  {
+    "_id": "3d93d1ef-3601-40e1-ac10-412568068613",
+    "name": "Employee 36",
+    "departmentId": "555309f7-ded5-433f-a5f2-1e937cfef945",
+    "position": "TUEeViQUXsKqxNA",
+    "salary": 63374.511495096325,
+    "hireDate": "2023-08-05T22:09:06.457Z",
+    "isFullTime": false,
+    "performanceRating": 3.241949459467275
+  },
+  {
+    "_id": "c11e43bb-dc6f-4775-a4d4-281fd17eabaa",
+    "name": "Employee 37",
+    "departmentId": "d989b564-4b71-4fad-9370-1e010ea84ec6",
+    "position": "NVXMkWrJpjt9F5S",
+    "salary": 33015.105764548585,
+    "hireDate": "2023-05-19T04:09:24.782Z",
+    "isFullTime": false,
+    "performanceRating": 1.223516170596322
+  },
+  {
+    "_id": "ebdf2675-bfe1-4558-90a2-b787a6a25957",
+    "name": "Employee 38",
+    "departmentId": "2e970de7-3e4f-4326-af1a-c5ef58ffea82",
+    "position": "XNuegaflZXDL7tD",
+    "salary": 58651.65048825153,
+    "hireDate": "2022-09-15T14:45:41.346Z",
+    "isFullTime": false,
+    "performanceRating": 2.2245487856379933
+  },
+  {
+    "_id": "ffb566de-de5d-4815-bf21-486c0b4bea28",
+    "name": "Employee 39",
+    "departmentId": "79314db8-da45-4bc2-8fc7-b6f50d798140",
+    "position": "1oBMSmCMmiiYNrh",
+    "salary": 175274.9776037513,
+    "hireDate": "2022-01-07T12:38:07.421Z",
+    "isFullTime": false,
+    "performanceRating": 2.783717522509286
+  },
+  {
+    "_id": "7ae86e25-4bcc-4a1f-ba9d-d93b495a4090",
+    "name": "Employee 40",
+    "departmentId": "e9c65aff-6279-46fa-a674-aec96cb01dd9",
+    "position": "K8EGAIj8jtVjYDV",
+    "salary": 78372.96729913904,
+    "hireDate": "2023-11-21T15:30:56.005Z",
+    "isFullTime": true,
+    "performanceRating": 3.5269925378260876
+  },
+  {
+    "_id": "12324adc-805c-49b1-846e-1d13c0e2228e",
+    "name": "Employee 41",
+    "departmentId": "2e970de7-3e4f-4326-af1a-c5ef58ffea82",
+    "position": "BL0PPz7b32St1L7",
+    "salary": 50248.38948689822,
+    "hireDate": "2023-05-06T11:05:15.528Z",
+    "isFullTime": true,
+    "performanceRating": 4.377838849985121
+  },
+  {
+    "_id": "09903ba6-c132-404b-beef-152a8ea18e17",
+    "name": "Employee 42",
+    "departmentId": "bab3d566-5118-497e-8250-98281c64d15b",
+    "position": "eLltu9xVgYUEqnr",
+    "salary": 197748.28966382006,
+    "hireDate": "2022-04-04T09:28:23.136Z",
+    "isFullTime": true,
+    "performanceRating": 4.727103695159606
+  },
+  {
+    "_id": "6ca0fc19-967c-407d-a22a-df8e32c1ac1e",
+    "name": "Employee 43",
+    "departmentId": "9a16fb5e-a8f6-405a-9646-41173f3ab6b0",
+    "position": "sOiMbdIbqrOW1Gg",
+    "salary": 68266.39976584067,
+    "hireDate": "2022-01-13T19:55:50.075Z",
+    "isFullTime": true,
+    "performanceRating": 4.582167024944644
+  },
+  {
+    "_id": "6a0ce52a-3882-4a94-851d-d60fcf0fa333",
+    "name": "Employee 44",
+    "departmentId": "9a16fb5e-a8f6-405a-9646-41173f3ab6b0",
+    "position": "mgny8heNleLHROa",
+    "salary": 156957.1441215863,
+    "hireDate": "2022-06-12T11:38:25.256Z",
+    "isFullTime": false,
+    "performanceRating": 1.054108560537407
+  },
+  {
+    "_id": "05f32978-61c8-4492-811c-863154a50e81",
+    "name": "Employee 45",
+    "departmentId": "ebcc298b-f067-47e6-8fa7-1aadd3a15427",
+    "position": "pAiJRAaHM6llxdy",
+    "salary": 42954.86739201316,
+    "hireDate": "2022-12-17T16:16:59.240Z",
+    "isFullTime": false,
+    "performanceRating": 3.1671792243900105
+  },
+  {
+    "_id": "0b0e7f34-70a4-47b4-b036-3b4bb579752b",
+    "name": "Employee 46",
+    "departmentId": "d9a5598a-3082-4c6b-89e1-f5db67c5a8f9",
+    "position": "8bdsDXeiLQibgir",
+    "salary": 159548.99174971925,
+    "hireDate": "2023-05-25T23:12:55.977Z",
+    "isFullTime": false,
+    "performanceRating": 4.663644252071936
+  },
+  {
+    "_id": "b76f854c-a2a9-4c55-b552-725c5087a70b",
+    "name": "Employee 47",
+    "departmentId": "bab3d566-5118-497e-8250-98281c64d15b",
+    "position": "sco8jytds3ffsqO",
+    "salary": 116806.92110244764,
+    "hireDate": "2022-06-08T00:21:48.361Z",
+    "isFullTime": true,
+    "performanceRating": 3.499861234801024
+  },
+  {
+    "_id": "d185e16a-176b-4061-ba1b-670f208ca1c2",
+    "name": "Employee 48",
+    "departmentId": "bab3d566-5118-497e-8250-98281c64d15b",
+    "position": "yglaEMOj69CcIE0",
+    "salary": 151728.19789952508,
+    "hireDate": "2023-10-26T23:20:46.305Z",
+    "isFullTime": false,
+    "performanceRating": 2.6468716565744472
+  },
+  {
+    "_id": "c731c090-91f0-4e9c-a59b-ef74774bab68",
+    "name": "Employee 49",
+    "departmentId": "65eca4bb-ec38-4fff-b50d-e995721df109",
+    "position": "kXeYgngA5snKEb1",
+    "salary": 159100.05691789463,
+    "hireDate": "2023-03-21T10:02:54.641Z",
+    "isFullTime": false,
+    "performanceRating": 3.730845394396062
+  },
+  {
+    "_id": "60b7cb7c-74e4-4197-a5fc-02a9537b2ed4",
+    "name": "Employee 50",
+    "departmentId": "0b806b9f-38d2-4653-9c69-43b82e1d8d7c",
+    "position": "iHobF2vF0vQEEYJ",
+    "salary": 157408.45990527337,
+    "hireDate": "2023-08-13T20:22:15.972Z",
+    "isFullTime": false,
+    "performanceRating": 1.770699595353121
+  },
+  {
+    "_id": "c4dd7eb8-076a-42e2-9331-ee842c0456bb",
+    "name": "Employee 51",
+    "departmentId": "80a14df0-eb1e-4d0f-9430-b78c9ea85fcd",
+    "position": "9BYNr2vZGyErLva",
+    "salary": 166796.9637990744,
+    "hireDate": "2022-06-23T03:28:27.030Z",
+    "isFullTime": false,
+    "performanceRating": 1.5049813620209642
+  },
+  {
+    "_id": "0fe4016b-85db-4085-bd1b-a9423072aff2",
+    "name": "Employee 52",
+    "departmentId": "1800f878-bb32-48e3-8ba5-a8e92eddf97a",
+    "position": "2a0rptDzZsnferc",
+    "salary": 166497.77623018998,
+    "hireDate": "2022-11-03T04:30:27.089Z",
+    "isFullTime": false,
+    "performanceRating": 1.875377605854756
+  },
+  {
+    "_id": "2d983530-72ad-4301-97e7-fbbcac248915",
+    "name": "Employee 53",
+    "departmentId": "e7072015-e321-4ba0-9d28-fca7bcd96a90",
+    "position": "mTJrkAcEjvTf1qR",
+    "salary": 178004.310959721,
+    "hireDate": "2023-04-01T07:32:10.207Z",
+    "isFullTime": false,
+    "performanceRating": 4.726131751577742
+  },
+  {
+    "_id": "30babfef-8ebe-45de-a137-39c627ec7ae4",
+    "name": "Employee 54",
+    "departmentId": "e7072015-e321-4ba0-9d28-fca7bcd96a90",
+    "position": "fINLO6SalwO0qIz",
+    "salary": 83488.55751907089,
+    "hireDate": "2022-07-05T18:01:16.975Z",
+    "isFullTime": false,
+    "performanceRating": 3.035973240036248
+  },
+  {
+    "_id": "c4835353-6a99-4a51-b70b-f0f43c458a8d",
+    "name": "Employee 55",
+    "departmentId": "e7072015-e321-4ba0-9d28-fca7bcd96a90",
+    "position": "D3Zd7E7RiiBiprY",
+    "salary": 162269.91108981438,
+    "hireDate": "2022-10-18T19:31:33.417Z",
+    "isFullTime": true,
+    "performanceRating": 1.5862060736323036
+  },
+  {
+    "_id": "86ce6e5e-6b20-448e-8924-be58be752335",
+    "name": "Employee 56",
+    "departmentId": "d9a5598a-3082-4c6b-89e1-f5db67c5a8f9",
+    "position": "XuA0qCObab7F9cb",
+    "salary": 173751.9380209094,
+    "hireDate": "2022-07-16T07:36:39.384Z",
+    "isFullTime": true,
+    "performanceRating": 3.056814097747875
+  },
+  {
+    "_id": "b1df8c33-46ff-4c86-8ce7-1ebde7697565",
+    "name": "Employee 57",
+    "departmentId": "e3d3ceaa-e252-482d-a3e5-caf3bc3b9f35",
+    "position": "sRQmaZWgZrHpFP5",
+    "salary": 119986.12611247292,
+    "hireDate": "2022-09-19T13:04:01.613Z",
+    "isFullTime": false,
+    "performanceRating": 2.6441286254107093
+  },
+  {
+    "_id": "2012fdd3-6e96-42e9-98ce-7e7917977d5d",
+    "name": "Employee 58",
+    "departmentId": "d1708dd1-65c9-446c-848d-8f4652dd08b3",
+    "position": "L32NGWhurqY4SJ5",
+    "salary": 38460.85454365522,
+    "hireDate": "2023-05-22T09:53:43.462Z",
+    "isFullTime": false,
+    "performanceRating": 2.901288970796301
+  },
+  {
+    "_id": "f0b56af2-9669-43dd-8a9a-f6f3b35f316c",
+    "name": "Employee 59",
+    "departmentId": "2e970de7-3e4f-4326-af1a-c5ef58ffea82",
+    "position": "xIgIFDDD3CiWK4A",
+    "salary": 172921.17860928364,
+    "hireDate": "2022-08-03T07:24:47.413Z",
+    "isFullTime": false,
+    "performanceRating": 4.426648805056919
+  },
+  {
+    "_id": "8881ead8-8839-440f-bb4e-ae75e5ecfbbb",
+    "name": "Employee 60",
+    "departmentId": "71385151-1a91-4684-8876-2817100b2500",
+    "position": "PEFa07vGDQkDEYo",
+    "salary": 43816.521300571,
+    "hireDate": "2023-10-19T08:33:34.736Z",
+    "isFullTime": true,
+    "performanceRating": 3.6464931158768428
+  },
+  {
+    "_id": "cfcc6251-fb07-48bc-969f-d72700fb30ba",
+    "name": "Employee 61",
+    "departmentId": "2275075a-db9f-44cd-990b-a7cc25bb9734",
+    "position": "s63EoeghCRmlOCl",
+    "salary": 45500.503538877325,
+    "hireDate": "2023-04-06T05:33:42.537Z",
+    "isFullTime": false,
+    "performanceRating": 3.7723940861231755
+  },
+  {
+    "_id": "3a371b73-b474-4c08-8de1-d57f5b556967",
+    "name": "Employee 62",
+    "departmentId": "e821c1ab-60f3-4da3-b3b8-95e09b50cfee",
+    "position": "6rwP7mKsimNjmtM",
+    "salary": 112826.25218293573,
+    "hireDate": "2022-01-15T21:50:15.387Z",
+    "isFullTime": false,
+    "performanceRating": 2.959651833796772
+  },
+  {
+    "_id": "3a47a87f-9a2e-477d-9965-b233d33eeda6",
+    "name": "Employee 63",
+    "departmentId": "f6fda844-23e9-4858-81b9-d085af800781",
+    "position": "dv8VhTIN1dC9mJ4",
+    "salary": 102900.59062511256,
+    "hireDate": "2022-01-27T11:53:18.432Z",
+    "isFullTime": true,
+    "performanceRating": 3.8504769702363504
+  },
+  {
+    "_id": "667d5025-5c1a-455a-9de2-c7b621af256c",
+    "name": "Employee 64",
+    "departmentId": "c6057dae-0c02-41a2-b093-dba974afd587",
+    "position": "4UMKYgBfqurtJYC",
+    "salary": 198864.55154855622,
+    "hireDate": "2022-11-14T04:01:23.392Z",
+    "isFullTime": false,
+    "performanceRating": 3.097683477450915
+  },
+  {
+    "_id": "04edc6c8-cc91-4469-9f27-3856abfb74b9",
+    "name": "Employee 65",
+    "departmentId": "bab3d566-5118-497e-8250-98281c64d15b",
+    "position": "SvueTIuQxNAWYLc",
+    "salary": 117193.35925740628,
+    "hireDate": "2023-04-01T03:54:23.624Z",
+    "isFullTime": true,
+    "performanceRating": 2.8993476442769586
+  },
+  {
+    "_id": "cfd898a7-6804-4987-ab1f-7c77d1b57a21",
+    "name": "Employee 66",
+    "departmentId": "c6057dae-0c02-41a2-b093-dba974afd587",
+    "position": "XvuR8MQsVoh91lI",
+    "salary": 135724.0706086487,
+    "hireDate": "2022-08-23T09:23:53.442Z",
+    "isFullTime": false,
+    "performanceRating": 3.57162191752547
+  },
+  {
+    "_id": "e44984bc-3fac-4afa-ab53-17b6565c1d48",
+    "name": "Employee 67",
+    "departmentId": "f6fda844-23e9-4858-81b9-d085af800781",
+    "position": "t0iuu412knt6AQ3",
+    "salary": 44726.3622405903,
+    "hireDate": "2023-03-23T16:40:34.943Z",
+    "isFullTime": true,
+    "performanceRating": 4.363391611151774
+  },
+  {
+    "_id": "cfa29214-cd2b-42bc-a55a-073789472920",
+    "name": "Employee 68",
+    "departmentId": "d989b564-4b71-4fad-9370-1e010ea84ec6",
+    "position": "wgBqiJm4mxZGcVu",
+    "salary": 76013.29430814991,
+    "hireDate": "2022-07-04T09:10:28.933Z",
+    "isFullTime": true,
+    "performanceRating": 4.163039489740146
+  },
+  {
+    "_id": "eee737ab-2f68-40dc-99fc-d244e0527cb1",
+    "name": "Employee 69",
+    "departmentId": "a11d9fb8-a2ee-4c9e-b62c-f01124e08a11",
+    "position": "oufYBqQK7912AYg",
+    "salary": 137317.312247367,
+    "hireDate": "2022-12-07T11:24:45.647Z",
+    "isFullTime": false,
+    "performanceRating": 1.0126194145639111
+  },
+  {
+    "_id": "42655403-5f0c-40b7-9be0-f111b43537d4",
+    "name": "Employee 70",
+    "departmentId": "44080225-5f8c-46b7-87f5-4650a6762883",
+    "position": "DFrOf1vd0XttbP2",
+    "salary": 164068.71074917915,
+    "hireDate": "2023-11-20T02:31:38.372Z",
+    "isFullTime": false,
+    "performanceRating": 3.610515856140208
+  },
+  {
+    "_id": "b6b6d1a6-c448-4aa9-afa4-467b2556f70f",
+    "name": "Employee 71",
+    "departmentId": "9a16fb5e-a8f6-405a-9646-41173f3ab6b0",
+    "position": "wzNl20GxTDfT11d",
+    "salary": 69393.54229454132,
+    "hireDate": "2023-06-20T07:13:23.855Z",
+    "isFullTime": true,
+    "performanceRating": 4.948180840530608
+  },
+  {
+    "_id": "e49999d1-17a8-4e84-b3e9-279263abba2a",
+    "name": "Employee 72",
+    "departmentId": "c1a2fe6e-90fa-4cb0-977f-6380b77a9ffe",
+    "position": "xtuwiq0TNiBIJrS",
+    "salary": 54424.49908170283,
+    "hireDate": "2022-01-10T02:53:27.620Z",
+    "isFullTime": false,
+    "performanceRating": 4.602742810061134
+  },
+  {
+    "_id": "507ff093-565a-4812-ba5e-bdfea0acd400",
+    "name": "Employee 73",
+    "departmentId": "88d368b5-6059-4313-9c16-f6f3b3e1f699",
+    "position": "HZGZ6fds9JgZHsm",
+    "salary": 176816.56169114285,
+    "hireDate": "2022-12-18T01:41:20.021Z",
+    "isFullTime": false,
+    "performanceRating": 2.5323150292162415
+  },
+  {
+    "_id": "99c4a0df-413a-4866-9292-59388aa9daf3",
+    "name": "Employee 74",
+    "departmentId": "c2e54664-4717-4e86-b868-734af6b9ed79",
+    "position": "7IpvZ9FmsKsnPWS",
+    "salary": 102895.1161049169,
+    "hireDate": "2022-04-29T02:28:16.686Z",
+    "isFullTime": false,
+    "performanceRating": 1.51268004287288
+  },
+  {
+    "_id": "b95f4985-de55-48f2-a795-4a83fac3909e",
+    "name": "Employee 75",
+    "departmentId": "5d5ee471-4e04-4bfa-b8b2-f9f316f2236f",
+    "position": "jEMW4wsQiTPbDFz",
+    "salary": 142560.12213757652,
+    "hireDate": "2023-06-06T05:39:41.520Z",
+    "isFullTime": true,
+    "performanceRating": 3.084895703364783
+  },
+  {
+    "_id": "9d5e719e-86e6-4e0d-a71b-e2821a51deed",
+    "name": "Employee 76",
+    "departmentId": "fbddb432-4c3b-4ba1-8fca-eff0ed47517e",
+    "position": "07S1K91GRF5Q8kh",
+    "salary": 148486.673528219,
+    "hireDate": "2022-06-09T16:53:56.115Z",
+    "isFullTime": false,
+    "performanceRating": 3.3509327231564283
+  },
+  {
+    "_id": "e0b2ac69-20bb-47f0-9fd6-c77179d616bc",
+    "name": "Employee 77",
+    "departmentId": "fbddb432-4c3b-4ba1-8fca-eff0ed47517e",
+    "position": "LDnK2AGm08pwiF0",
+    "salary": 107452.99150726091,
+    "hireDate": "2023-02-24T23:57:27.948Z",
+    "isFullTime": false,
+    "performanceRating": 3.4549436201129735
+  },
+  {
+    "_id": "c3148eef-8d70-4742-bdd1-a12091c1723e",
+    "name": "Employee 78",
+    "departmentId": "e7072015-e321-4ba0-9d28-fca7bcd96a90",
+    "position": "P4hy5LlqleZze01",
+    "salary": 187822.85746126866,
+    "hireDate": "2023-05-21T19:03:08.936Z",
+    "isFullTime": true,
+    "performanceRating": 1.5536593078906522
+  },
+  {
+    "_id": "13ec7d3b-e8f8-4bea-895b-a0a91c44f9ed",
+    "name": "Employee 79",
+    "departmentId": "e3d3ceaa-e252-482d-a3e5-caf3bc3b9f35",
+    "position": "aeO7mdlUFIO1DK7",
+    "salary": 156341.03948279878,
+    "hireDate": "2023-01-16T07:56:19.936Z",
+    "isFullTime": false,
+    "performanceRating": 4.8086871310765105
+  },
+  {
+    "_id": "07d00e45-2e47-413a-b408-50753b73bc44",
+    "name": "Employee 80",
+    "departmentId": "85a50c74-c89b-491f-949f-1cbdd7da0eb5",
+    "position": "Cx6kBpF055ESvdT",
+    "salary": 181232.8947811892,
+    "hireDate": "2023-04-01T03:46:13.314Z",
+    "isFullTime": false,
+    "performanceRating": 2.6795732965700028
+  }
+]
