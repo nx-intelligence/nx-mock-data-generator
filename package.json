@@ -11,7 +11,8 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "test": "node dist/test/example.js",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "deps:latest": "npx npm-check-updates -u && npm install"
   },
   "keywords": [
     "mock",
@@ -30,8 +31,5 @@
   "engines": {
     "node": ">=14.0.0"
   },
-  "devDependencies": {
-    "typescript": "^4.9.0",
-    "@types/node": "^16.0.0"
-  }
+  "devDependencies": {}
 }
